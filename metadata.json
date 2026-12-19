@@ -1,0 +1,6 @@
+{
+  "name": "Kiln Range 3D FPS",
+  "description": "High-fidelity procedural PBR 3D tactical shooting range and combat test field built with React, TypeScript, and Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
